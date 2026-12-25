@@ -1,0 +1,15 @@
+{
+  "name": "kazakaz",
+  "short_name": "kazakaz",
+  "description": "Раз в неделю всё для дома приезжает к соседу",
+  "lang": "ru",
+  "start_url": "/kazakaz/app/",
+  "scope": "/kazakaz/",
+  "display": "standalone",
+  "background_color": "#D0121B",
+  "theme_color": "#D0121B",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
